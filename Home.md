@@ -1,1 +1,4 @@
-Welcome to the brokerapi wiki!
+
+# Releasing
+
+* [[Releasing new BrokerAPI major version]]

@@ -8,7 +8,7 @@ module github.com/pivotal-cf/brokerapi/v9
 ```
 Read more about major versions [here](https://golang.org/doc/modules/major-version)
 
-3. Now all in code imports need to be updated to point to v9. It can be done manually, but that's what machines were invented for. 
+3. Now all in-code imports need to be updated to point to v9. It can be done manually, but that's what machines were invented for. 
 You can use tools like `mod` that update all import statements. You can find the tool [here](https://github.com/marwan-at-work/mod). 
 
 After installing it run:
